@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# EDIT: replace with your live domain
-Sitemap: https://your-domain.com/sitemap.xml
+# Update if you add a custom domain
+Sitemap: https://gaming-cafe-dhangadhi.vercel.app/sitemap.xml
