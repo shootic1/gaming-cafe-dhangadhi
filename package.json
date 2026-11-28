@@ -1,0 +1,16 @@
+{
+  "name": "dhangadhi-gaming-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coming Soon landing page for a gaming cafe & esports lounge in Dhangadhi, Kailali, Nepal.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo \"Static site: no build step needed.\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "license": "UNLICENSED"
+}
